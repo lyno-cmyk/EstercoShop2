@@ -1,0 +1,65 @@
+.description {
+ background-color: rgb(248, 240, 223);
+ font-family: Roboto;
+ box-shadow: 0px -1px 5px rgba(0, 0, 0, 0.15);
+ display: flex;
+ flex-direction: row;
+ justify-content: space-between;
+ align-items: center;
+ padding-bottom: 35px;
+
+}
+.descricao-left{
+  width: 280px;
+  margin-left: 120px;
+  margin-top: 50px;
+  text-align: left;
+  
+}
+.subtitulo {
+  font-weight: 600;
+  line-height: 90px;
+  color: rgb(45, 71, 25);
+}
+.descricao {
+  margin-top: 17px;
+  font-size: 19px;
+  line-height: 24px;
+}
+p {
+  margin: 0;
+}
+.ver-produtos {
+  margin-top: 20px;
+  color: white;
+  font-size: 22px;
+  font-family: Arial;
+  
+  background-color:rgb(63, 120, 36);
+  border-color: rgb(63, 120, 36);
+  border-style: solid;
+  border-radius:10px ;
+  width: 200px;
+  height: 50px;
+  cursor: pointer;
+  text-align: center;
+}
+.ver-produtos:hover {
+  background-color:rgb(79, 145, 48); 
+  border-color:rgb(79, 145, 48);
+  color: rgb(154, 245, 161);
+
+}
+.folha-do-botao{
+  height: 20px;
+}
+.folha-do-botao:hover{
+ 
+}
+.bota {
+  height: 350px;
+  margin-right: 300px;
+  position: relative;
+  top: 50px;
+  
+}
